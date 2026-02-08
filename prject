@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Hearts Bakery</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #fff0f5;
+      color: #4a2c2a;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #ff6f91, #ff9aa2);
+      padding: 40px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-family: "Pacifico", cursive;
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    /* Navigation */
+    nav {
+      background: #ffb7c5;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4a2c2a;
+      margin: 0 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff3f6c;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: #ff3f6c;
+    }
+
+    .hero button {
+      padding: 12px 25px;
+      background: #ff3f6c;
+      border: none;
+      color: white;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .hero button:hover {
+      background: #e62e5c;
+    }
+
+    /* Products */
+    .products {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .products h2 {
+      margin-bottom: 40px;
+      color: #ff3f6c;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .product {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .product h3 {
+      margin: 15px 0 5px;
+    }
+
+    .price {
+      color: #ff3f6c;
+      font-weight: bold;
+    }
+
+    /* About */
+    .about {
+      background: #ffe4ec;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .about h2 {
+      color: #ff3f6c;
+    }
+
+    /* Contact */
+    .contact {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .contact input,
+    .contact textarea {
+      width: 90%;
+      max-width: 400px;
+      padding: 12px;
+      margin: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .contact button {
+      background: #ff3f6c;
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      background: #ff9aa2;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Sweet Hearts Bakery</h1>
+    <p>Made with Love for Valentine’s Day 💕</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Treats</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <h2>Fresh Baked Love in Every Bite</h2>
+    <p>Valentine’s cupcakes, cookies, cakes & more!</p>
+    <button>Order Now 💝</button>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <h2>Our Valentine Specials</h2>
+
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1601972599722-25b1b525c720" alt="Cupcakes">
+        <h3>Heart Cupcakes</h3>
+        <p class="price">$12 / box</p>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1612198791368-8e7a4e8d0f20" alt="Cookies">
+        <h3>Love Cookies</h3>
+        <p class="price">$8 / pack</p>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Cake">
+        <h3>Chocolate Rose Cake</h3>
+        <p class="price">$35</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      At Sweet Hearts Bakery, we believe every dessert should be made
+      with love. Our Valentine collection is handcrafted to make
+      your special moments even sweeter. 💖
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Place an Order</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required><br>
+      <input type="email" placeholder="Your Email" required><br>
+      <textarea rows="4" placeholder="Your Order"></textarea><br>
+      <button type="submit">Send Order</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Sweet Hearts Bakery | Made with 💕</p>
+  </footer>
+
+</body>
+</html>
